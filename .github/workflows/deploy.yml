@@ -19,8 +19,8 @@ jobs:
         server: ${{ secrets.FTP_SERVER }}
         username: ${{ secrets.FTP_USERNAME }}
         password: ${{ secrets.FTP_PASSWORD }}
-        # InfinityFree's root web folder is always htdocs/
-        server-dir: htdocs/
+        # Target the folder of your new subdomain
+        server-dir: anti.infinityfree.io/htdocs/
         exclude: |
           **/.git*
           **/.git*/**
